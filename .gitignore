@@ -16,3 +16,11 @@ logs/
 *.mp4
 libero.egg-info/
 .vscode/
+
+# --- risky_scenes/ additions ---
+.DS_Store
+__pycache__/
+# regenerable byproduct of generate_risky_scenes.py:
+risky_scenes/_generated_raw/
+# keep the scripted-visualization mp4s (the *.mp4 rule above would hide them):
+!risky_scenes/videos/*.mp4
